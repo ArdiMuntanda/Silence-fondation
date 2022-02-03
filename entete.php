@@ -1,4 +1,3 @@
-ardi
 <header class="entete">
     <section class="header_top">
         <ul class="header_coordinate">
