@@ -1,0 +1,301 @@
+/* Colors :
+violet: #947695;
+red: #FB6362;
+blue: #679ACB;
+*/
+.board_box {
+    display: flex; 
+    align-items: center; 
+    justify-content: space-around;
+    width: 100%;
+    min-height: 100vh;
+    background-color: #E5E5E5; 
+}
+.dashboard_menu {
+    width: 15%;
+    background-color: white;
+    border: 1px solid #947695; 
+    border-radius: 5px;
+    box-shadow: 2px 3px 2px;
+    margin: 20px;
+}
+.dashboard_container {
+    width: 70%;
+    background-color: white;     
+    border: 1px solid #947695; 
+    border-radius: 5px;
+    box-shadow: 2px 3px 2px;
+    height: 95vh;
+    max-height: 95vh;
+    overflow-y: auto;
+}
+.dashboard_menu .primary_board_menu {
+    margin: 0; 
+    padding: 0;
+    width: 100%;
+
+}
+.dashboard_menu .primary_board_menu li {
+    list-style-type: none; 
+    border-top: 1px solid #947695;
+}
+.dashboard_menu .primary_board_menu li a {
+    color: black; 
+    text-decoration: none; 
+    margin: 14px;
+    display: block; 
+}
+.dashboard_menu h3 span {
+    font-weight: normal; 
+    font-size: 17px;
+}
+/* style  du menu du Cms */
+.content_menu {
+    width: 70%;
+    margin: 20px;
+    padding: 0px;
+}
+.content_menu li {
+    display: grid;
+    place-items: center;
+    list-style-type: none;
+    width: 80%;
+    padding: 7px 15px;
+    border: 1px solid #679ACB;
+    border-radius: 4px;
+    margin: 20px;
+    height: 35px;
+    transition: .2s;
+}
+.content_menu li a {
+    text-decoration: none; 
+    color: black; 
+    font-weight: bold;
+    transition: .2s;
+}
+.content_menu li:hover {
+    border-width: 2px;
+
+}
+.content_menu li:hover a{
+    font-weight: bold;
+    color: #679ACB;
+}
+/* style de la page de gestion des partenaire */
+.one_partner {
+    display: flex; 
+    justify-content: space-between;
+    align-items: center;
+    margin: 15px;
+    border: 1px solid #947695;
+     border-radius: 3px;
+    width: 65%;
+}
+/* style du formulaire de modification du contenu de la page apropos */ 
+.apropos_form {
+    width: 70%;
+    text-align: left;
+}
+/* style de la messagerie */ 
+.admin_messagerie_block form {
+    width: 75%;
+}
+.admin_messagerie_block form fieldset {
+    border: 1px solid #947695;
+    border-radius: 5px;
+    margin: 25px;
+}
+
+/* style du gestionnaire de membre */
+.member_result_block {
+    width: 75%;
+}
+.member_result_block div {
+    width: 80%;
+    display: flex; 
+    align-items: center;
+    border: 1px solid #679ACB;
+    border-radius: 5px;
+    margin: 20px;
+}
+.member_result_block div h3 span {
+    font-weight: normal; 
+    font-size: 15px;
+}
+.member_result_block div h3 a {
+    text-decoration: none; 
+    color: black; 
+}
+.board_profile_img {
+    width: 100px; 
+    height: 100px;
+    background-size: cover !important;
+    margin: 15px;
+    border-radius: 50%;
+}
+.bill_table {
+    width: 80%;
+    border-collapse: collapse;
+}
+.bill_table td, .bill_table th {
+    border: 2px solid black;
+    text-align: center;
+}
+.notification_box {
+    border: 2px solid #947695; 
+    border-radius: 5px;
+    width: 80%;
+    margin: 15px;
+}
+.notification_box h6 {
+    margin: 5px;
+}
+.all_recit {
+    height: 90vh;
+    overflow-y: auto;
+}
+.one_recit {
+    display: flex;
+    align-items: center; 
+    justify-content: space-between;
+    border: 2px solid #947695; 
+    border-radius: 5px; 
+    width: 80%;
+    padding:5px;
+    margin: 10px;
+}
+.one_recit h4 {
+    margin: 8px;
+}
+@media screen and (max-device-width: 925px){
+    .dashboard_menu {
+        display: flex;
+        width: 90%;
+    }
+    .board_profile_img {
+        width: 65px;
+        height: 65px;
+    }
+    .dashboard_menu header figure img {
+        height: 65px !important;
+    }
+    .dashboard_menu header h3 {
+        display: none; 
+    }
+    .dashboard_menu .primary_board_menu {
+        display: flex;
+        justify-content: space-around;
+    }
+    .dashboard_menu .primary_board_menu li {
+        border-top: none; 
+    }
+    .dashboard_container {
+        width: 90%;
+        margin-bottom: 25px;
+    }
+    .board_box {
+        flex-direction: column;
+    }
+}
+
+@media screen and (max-device-width: 610px){
+    /* responsive nav bar */
+    .board_box nav {
+        position: relative;
+    }
+    .secondary_menu_button {
+        display: block !important;
+        height: 37px;
+        width: 37px;
+        border: 1px solid rgba(0, 0, 0, .4);
+        transition: 0.4s;
+        border-radius: 50%;
+        margin: 7px;
+    }
+    .secondary_menu_button:hover {
+        border: 1px solid rgba(0, 0, 0, 1);
+    }
+    .secondary_menu_button #bubbles div{
+        height: 5px;
+        width: 5px;
+        background-color: black;
+        border-radius: 50%;
+        margin: 3px;
+    }
+    .secondary_menu {
+        display: block;
+        background-color: white;
+        width: 100% ;
+        padding: 0 ;
+        border: none;
+        margin: 0;
+        z-index: 100;
+        box-shadow: 0px 3px 2px rgba(0, 0, 0, .7);
+        position: absolute; 
+        top: 100%;
+    }
+    .secondary_menu li {
+        list-style-type: none;
+        padding: 10px 15px;
+        transition: .4s;
+
+    }
+    .secondary_menu li:hover a {
+        color: #FB6362;
+    }
+    .secondary_menu li a {
+        color: black; 
+        text-decoration: none;
+    }
+    #bubbles {
+        margin-top: 50%;
+        transform: translateY(-50%);
+    }
+    .dashboard_menu {
+        align-items: center;
+        justify-content: space-between;
+    }
+    .dashboard_menu header h3 {
+        display: block; 
+    }
+    .dashboard_menu header h3 span {
+        display: none; 
+    }
+    .dashboard_menu header {
+        display: flex; 
+        align-items: center;
+    }
+    .dashboard_menu .primary_board_menu {
+        display: none;
+    }
+    .board_profile_img {
+        width: 50px;
+        height: 50px;
+    }
+    /* responsive identité membre */ 
+    #identite_membre {
+        flex-direction: column; 
+        align-items: center !important;
+        justify-content: space-around;
+    }
+    #identite_membre figure {
+        width: 100% !important;
+    }
+    #identite_membre figure div {
+        margin: auto; 
+    }
+    /* responsive partner page */
+    .one_partner {
+        width: 90%;
+    }
+    .one_partner h3 {
+        display: none; 
+    }
+    .one_partner figure {
+        margin: 15px 0px;
+    }
+    /* responsive messagerie */
+    .admin_messagerie_block form {
+        width: 100%;
+    }
+}

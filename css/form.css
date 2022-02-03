@@ -1,0 +1,200 @@
+/* Colors :
+violet: #947695;
+red: #FB6362;
+blue: #679ACB;
+*/
+
+/* style des formulaires */ 
+.text_input {
+    color: black; 
+    background-color: white; 
+    border: 1px solid #679ACB;
+    border-radius: 3px;
+    padding: 7px 15px;
+    margin: 5px;
+    text-align: center;
+}
+.text_input:focus {
+    border: 2px solid #679ACB !important;
+}
+.textarea {
+    color: black; 
+    background-color: white; 
+    border: 1px solid #679ACB;
+    border-radius: 3px;
+    padding: 7px 15px;
+    margin: 5px;
+    text-align: justify;
+}
+.form_link {
+    text-decoration: none; 
+    transition: 0.4s;
+}
+.form_link.blue {
+    color: #679ACB;
+}
+.form_link.red {
+    color: #FB6362;
+}
+.form_link.violet {
+    color: #947695;
+}
+.form_link:hover {
+    font-weight: bold;
+}
+.form_msg {
+    font-weight: bold;
+    color: #FB6362;
+}
+.submit_button1 {
+    background-color: #947695;
+    color: white; 
+    padding: 7px 15px;
+    margin: 25px;
+    border: 2px solid #947695;
+    border-radius: 20px;
+    font-weight: bold;
+    transition: 0.4s;
+}
+.submit_button1:hover {
+    background-color: white; 
+    color: #947695;
+}
+.submit_button2 {
+    background-color: #FB6362;
+    color: white; 
+    padding: 7px 15px;
+    margin: 15px;
+    border: 2px solid #FB6362;
+    border-radius: 20px;
+    font-weight: bold;
+    transition: 0.4s;
+}
+.submit_button2:hover {
+    background-color: white; 
+    color: #FB6362;
+}
+/* style des buttons */
+.special_button {
+    text-decoration: none; 
+    font-weight: bold; 
+    font-size: 18px;
+    padding: 7px 27px; 
+    border-radius: 20px;  
+    margin: 25px;
+    cursor: pointer;
+    transition: all 0.4s;
+    position: relative; 
+    background-color: #679ACB;
+    color: white;
+}   
+.special_button:after {
+    content: '»';
+    position: absolute;
+    opacity: 0;     
+    right: -10px;
+    transition: 0.5s;
+}
+.special_button:hover:after {
+    opacity: 1;
+    right: 10px;
+}
+.special_button.red_bg {
+    background-color: #FB6362;
+    color: white;
+}
+.special_button.blue_bg {
+    background-color: #679ACB;
+    color: white;
+}
+.button {
+    text-decoration: none; 
+    font-weight: bold; 
+    font-size: 18px;
+    padding: 7px 20px; 
+    border-radius: 20px;  
+    margin: 25px;
+    cursor: pointer;
+}
+.button.violet {
+    background-color: #947695;
+    color: white; 
+    border: 2px solid #947695; 
+    transition: 0.4s;
+}
+.button.violet:hover {
+    color: #947695;
+    background-color: white;
+    border: 2px solid #947695;
+}
+.button.red_bg {
+    background-color: #FB6362;
+    color: white;
+    border: 2px solid #FB6362;
+    transition: 0.4s;
+}
+.button.red_bg:hover {
+    border: 2px solid white;
+}
+.button.red {
+    background-color: #FB6362;
+    color: white;
+    border: 2px solid #FB6362;
+    transition: 0.4s;
+}
+.button.red:hover {
+    background-color: transparent;
+    color: #FB6362;
+    border: 2px solid #FB6362;
+}
+.button.blue_bg {
+    background-color: #679ACB;
+    color: white;
+    border: 2px solid #679ACB;
+    transition: 0.4s;
+}
+.button.blue_bg:hover {
+    border: 2px solid white;
+}
+.button.blue {
+    background-color: #679ACB;
+    color: white;
+    border: 2px solid #679ACB;
+    transition: 0.4s;
+}
+.button.blue:hover {
+    background-color: white; 
+    color: #679ACB;
+    border: 2px solid #679ACB;
+}
+.button.red_border {
+    color:#FB6362; 
+    background-color: white;
+    border: 2px solid #FB6362;
+    transition: .4s;
+}
+.button.red_border:hover {
+    color:white;
+    background-color: #FB6362;
+}
+.button.blue_border {
+    color:#679ACB; 
+    background-color: white;
+    border: 2px solid #679ACB;
+    transition: .4s;
+}
+.button.blue_border:hover {
+    color:white;
+    background-color: #679ACB;
+}
+@media screen and (max-device-width: 925px){
+    .text_input, .textarea {
+        width: 75%;
+    }
+    
+}
+@media screen and (max-device-width: 435px){
+    .text_input, .textarea {
+        width: 85%;
+    }
+}

@@ -1,0 +1,106 @@
+/* Colors :
+violet: #947695;
+red: #FB6362;
+blue: #679ACB;
+*/ 
+.new_topic_button {
+    width: 65%;
+    margin: 35px;
+}
+.new_topic {
+    width: 60%; 
+    display: none;
+}
+.topics_list {
+    width: 80%; 
+    margin: 50px 20px;
+    min-height: 80vh;
+    z-index: 100;
+    position: relative;
+}
+.forum_blue_bg {
+    background-color: #679ACB;
+    opacity: 0.3;
+    width: 50%;
+    height: 75vh;
+    z-index: 1;
+    position: absolute; 
+    left: 50%;
+    transform: translateX(-50%);
+    /* display: grid;
+    place-items: center;*/
+}
+.topic_items {
+    z-index: 100;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border: 2px solid #947695;
+    border-radius: 10px;
+    margin: 15px;
+    width: 75%;
+    background-color: white;
+    margin-top: 25px;
+}
+.topic_items div {
+    margin: 15px;
+}
+.topic_items h3 {
+    margin: 5px 35px;
+}
+.topic_items h3 span {
+    font-size: 18px;
+    font-weight: normal; 
+    
+}
+.topic_items h3 a {
+    color: black; 
+    text-decoration: none; 
+}
+/* page d'un sujet particuliier */
+.topics_message_block article {
+    border: 2px solid #947695;
+    border-radius: 10px;
+    background-color: white;
+    margin: 20px;
+    width: 60%;
+}
+.topics_message_block article p {
+    margin: 25px;
+    text-align: justify; 
+}
+.topics_message_block footer {
+    margin: 15px;
+}
+.topic_message {
+    border: 2px solid #FB6362;
+    border-radius: 10px;
+    width: 60%; 
+    margin:25px;
+    background-color: white; 
+}
+.topics_message_block article header {
+    display: flex; 
+    align-items: center;
+}
+@media screen and (max-device-width: 925px){
+    .topics_list {
+        width: 100%;
+        margin: 0;
+    }
+    .topic_items {
+        width: 85%;
+    }
+    .forum_blue_bg {
+        width: 65%;
+    }
+    .new_topic_button {
+        width: 85%;
+    }
+    .new_topic {
+        width: 77%;
+    }
+    .topic_message, .topics_message_block article {
+        width: 85% !important;
+    }
+}

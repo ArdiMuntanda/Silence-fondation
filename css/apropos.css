@@ -1,0 +1,64 @@
+/* Colors :
+violet: #947695;
+red: #FB6362;
+blue: #679ACB;
+*/
+/* style de la page apropos */ 
+.apropos_cover {
+    height: 60vh; 
+    width: 100%;
+    background: url("../photos/Image  9.png") center no-repeat;
+    background-size: cover; 
+    margin-bottom: 25px;
+}
+.apropos_story, .apropos_vision, .apropos_fonctionnement {
+    margin: 50px 0px;
+    border-bottom: 2px solid rgba(103, 154, 203, 0.5);
+}
+.apropos_president {
+    margin: 50px 20px;
+}
+.apropos_president article {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    
+}
+.apropos_president article .president_text {
+    width: 55%;
+
+}
+.apropos_president .president_text div {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    display: -webkit-box;
+    -webkit-line-clamp: 9;
+    -webkit-box-orient: vertical;
+    text-align: justify;
+}
+.president_text div h2 {
+    color: #679ACB;
+}
+.president_img {
+    height: 220px;
+    width: 220px;
+    border-radius: 50%;
+    background-color:  rgba(103, 154, 203, 0.5);
+
+}
+.apropos_story article, .apropos_vision article, .apropos_fonctionnement article {
+    width: 70%;
+    text-align: justify;
+    margin: 50px;
+}
+@media screen and (max-device-width: 805px){ 
+    .apropos_president article {
+        flex-direction: column;
+    }
+    .apropos_president article .president_text {
+        width: 85%;
+    }
+    .apropos_cover {
+        height: 45vh;
+    }
+}

@@ -1,0 +1,52 @@
+/* Colors :
+violet: #947695;
+red: #FB6362;
+blue: #679ACB;
+*/
+#form_part1, #form_part2, #form_part3 {
+    border: none; 
+    background-color: rgba(103, 154, 203, 0.4);
+    width: 80%;
+}
+#adhesion_form label {
+    display: inline-block;
+    margin: 10px 0px;
+}
+
+/*#adhesion_form .textual_input {
+    text-align: left; 
+    border: none; 
+    border-bottom: 1px solid #679ACB;
+    border-radius: 0px;
+    width: 80%;
+    padding-left: 0px;
+}*/
+.radio_input {
+    width: 20px !important;
+}
+#adhesion_form div {
+    text-align: left;
+    margin: 20px;
+    min-height: 7vh;
+    background-color: white; 
+    width: 50%;
+    padding: 20px;
+    border-radius: 5px;
+}
+@media screen and (max-device-width: 925px){
+    #adhesion_form div {
+        width: 85%;
+    }
+}
+@media screen and (max-device-width: 435px){
+    #form_part1, #form_part2, #form_part3 {
+        width: 100%;
+        margin: 0px;
+        padding: 0px;
+        overflow-x: hidden;
+    }
+    #adhesion_form div {
+        padding: 10px 7px;
+        margin: 20px 10px;
+    }
+}
