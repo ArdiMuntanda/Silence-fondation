@@ -31,7 +31,7 @@
             <ul>
                 <li><a href="donner.php">Faire un don</a></li>
                 <li><a href="adherer.php">Adhérer à la fondation</a></li>
-                <li><a href="connexion.php">Se connection</a></li>
+                <li><a href="connexion.php">Se connecter</a></li>
             </ul>
         </div>
     </section>
