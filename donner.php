@@ -27,7 +27,7 @@ if (isset($_POST["don_submit"])) {
                         <input type="tel" class="text_input" name="tel" placeholder="Votre numéro de téléphone" required><br><br>
                         <input type="email" class="text_input" placeholder="Votre adresse mail" name="email" ><br><br><br>
                         <input type="text" class="text_input" name="montant" placeholder="Combien donnez-vous ?" required><br><br>
-                    
+                        <textarea name="motif"  cols="30" rows="10">Quel est le motif de votre contribution ?</textarea><br><br>                   
                 </section>
                 <section class="payement_method">
                     <h3>Methode de payement</h3>
