@@ -145,7 +145,7 @@ if (isset($_POST["event_submit"])) {
                                 <span class="member_result_msg"></span>
                                 <article class="member_result_block">
                                     <section id="all_members">
-                                        <?php $request = $bdd-> query("SELECT * FROM membres ORDER BY moment DESC");
+                                        <?php $request = $bdd-> query("SELECT * FROM membres ORDER BY `status`");
                                         while ($res = $request -> fetch()) { ?>
                                             <div>
                                                 <figure>
