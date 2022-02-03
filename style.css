@@ -1,0 +1,207 @@
+@import url("css/index.css");
+@import url("css/police.css");
+@import url("css/apropos.css");
+@import url("css/forum.css");
+@import url("css/form.css");
+@import url("css/dashboard.css");
+@import url("css/actions.css");
+@import url("css/loging.css");
+@import url("css/donner.css");
+
+/* Colors :
+violet: #947695;
+red: #FB6362;
+blue: #679ACB;
+*/
+body {
+    width: 100%;
+    margin: 0;
+    padding: 0;
+}
+/* entete et pied de page */
+.header_top {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    background-color: #679ACB;
+}
+.header_top ul {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    margin: 0px; 
+}
+.header_top ul li {
+    list-style-type: none;
+    margin: 5px 15px ;
+    color: white; 
+}
+.header_coodinate {
+    width: 60%;
+}
+.header_sm_logos {
+    width: 15%;
+}
+.header_bottom {
+    display: flex; 
+    align-items: center;
+    justify-content: space-between;
+}
+.header_logo {
+    margin: 8px 30px;
+    display: flex; 
+    align-items: center;
+    justify-content: left;
+}
+.header_logo figure  {
+    margin: 0px;
+    padding: 0px;
+}
+.header_menu {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-around;
+    margin: 0px 30px;
+}
+.header_menu li {
+    list-style-type: none;
+    margin: 5px 15px; 
+    font-weight: bold;
+}
+.header_menu li a {
+    text-decoration: none; 
+    color:black; 
+    transition: 0.4s;
+}
+.header_menu li:hover a {
+    color: #FB6362;
+}
+.header_menu .button {
+    margin: 0px 50px;
+    color: white; 
+    text-decoration: none;
+    font-weight: bold;  
+}
+/* style du dropdown menu */
+.down_options {
+    position: relative; 
+    margin: 5px 15px;
+    margin-bottom: 0px;
+    padding-bottom: 20px;
+
+}
+.down_options:hover .dropdown {
+    display: block; 
+}
+.down_options a {
+    text-decoration: none; 
+    color:black; 
+    transition: 0.4s;
+    font-weight: bold;
+}
+.dropdown_button {
+    padding: 7px 15px;
+    transition: 0.4s;
+    cursor: pointer; 
+}
+.dropdown_button:hover {
+    color: #FB6362;
+}
+.dropdown {
+    background-color: white;
+    position: absolute;
+    margin-left: 50%;
+    transform: translateX(-50%);
+    margin-top: 20px;
+    border: 1px solid #679ACB;
+    border-radius: 3px;
+    z-index: 200;
+    display: none; 
+    transition: 0.4s;
+
+}
+.dropdown a {
+    display: block !important;
+    margin: 15px 0px;
+    min-width: 200px;;
+    padding: 7px 15px;
+    transition: 0.4s;
+
+}
+.dropdown a:hover {
+    color: #FB6362;
+}
+.entete {
+    box-shadow: 0px 4px 2px rgba(0, 0, 0, 0.5);
+}
+/* style du pied de page */
+.pied {
+    border-top: 2px solid rgba(148, 118, 149, .5);
+}
+.pied_top {
+    display: flex; 
+    align-items: flex-start; 
+    justify-content: space-around; 
+    padding: 15px 0px;
+}
+.pied_top ul {
+    padding: 0px;
+}
+.pied_top ul li {
+    list-style-type: none;
+    margin: 15px 15px;
+}
+.pied_top ul li a {
+    text-decoration: none; 
+    color: black; 
+}
+.pied_logo_section {
+    width: 20%;
+    margin-top: 25px;
+}
+.footer_sm_logos {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    flex-direction: row;
+}
+.footer_sm_logos  a {
+    display: block; 
+    margin: 20px;
+}
+.pied_top h3, .pied_top h3 a {
+    color: #679ACB;
+    text-decoration: none;
+}
+.pied_bottom {
+    height: 55vh; 
+    display: flex; 
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+    background: url("photos/footer cover.jpg") center no-repeat;
+    background-size: cover; 
+}
+.pied_overlay {
+    width: 100%;
+    height: 55vh;
+    background-color: black;
+    opacity: 0.4;
+    position: absolute;
+    z-index: 1; 
+    
+}
+.pied_merci {
+    color: white; 
+    z-index: 100;
+}
+/* page de connexion */ 
+.connexion_cover {
+    width: 100%;
+    height: 40vh;
+    background-color: #FB6362;
+    background: url("photos/connexion.jpg") no-repeat center;  
+    background-size: cover; 
+
+}

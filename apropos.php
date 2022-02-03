@@ -1,0 +1,60 @@
+
+<?php session_start();
+include("lien_db.php");
+$req = $bdd-> query("SELECT * FROM apropos");
+$text = $req-> fetch(); 
+?>
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Qui sommes-nous || Silence Fondation</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <?php include("entete.php"); ?>
+    <div class="contenu" align="center">
+        <section class="apropos_cover">
+
+        </section>
+
+        <section class="apropos_story" id="histoire">
+            <h2>Notre histoire</h2>
+            <article>
+               <?=$text["histoire"]; ?> 
+            </article>
+        </section>
+
+        <section class="apropos_vision" id="vision">
+            <h2>Notre vision</h2>
+            <article>
+            <?=$text["vision"]; ?> 
+            </article>
+        </section>
+
+        <section class="apropos_fonctionnement" id="fonctionnement">
+            <h2>Notre fonctionnement</h2>
+            <article>
+            <?=$text["fonctionnement"]; ?>
+            </article>
+        </section>
+
+        <section class="apropos_president" id="president">
+            <article>
+                <div class="president_img">
+                </div>
+                <div class="president_text">
+                    <h2>Mot du président</h2>
+                    <div><?=$text["president"]; ?></div><br >
+                    <a href="mot_du_president.php" class="form_link red">Lire la suite</a>
+                </div>
+                     
+            </article>
+        </section>
+
+        <?php  include("call_to_action.php");  ?>
+    </div>
+    <?php include('pied.php'); ?>
+</body>
+</html>
