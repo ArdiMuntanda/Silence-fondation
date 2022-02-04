@@ -28,6 +28,9 @@ blue: #679ACB;
     width: 55%;
 
 }
+.apropos_president .president_text p {
+  text-align: justify;
+}
 .president_text div h2 {
     color: #679ACB;
 }
