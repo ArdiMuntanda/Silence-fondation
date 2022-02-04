@@ -28,14 +28,6 @@ blue: #679ACB;
     width: 55%;
 
 }
-.apropos_president .president_text div {
-    overflow: hidden;
-    text-overflow: ellipsis;
-    display: -webkit-box;
-    -webkit-line-clamp: 9;
-    -webkit-box-orient: vertical;
-    text-align: justify;
-}
 .president_text div h2 {
     color: #679ACB;
 }
