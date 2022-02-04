@@ -31,6 +31,9 @@ blue: #679ACB;
 .apropos_president .president_text p {
   text-align: justify;
 }
+.apropos_president .president_text h3 {
+    text-align: left;
+}
 .president_text div h2 {
     color: #679ACB;
 }
