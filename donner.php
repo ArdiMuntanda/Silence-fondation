@@ -25,7 +25,7 @@ if (isset($_POST["don_submit"])) {
     <?php include("entete.php"); ?>
     <div class="contenu" align="center">
         <h2>Faire une don</h2>
-        <form action="https://api-testbed.maxicashapp.com/donationentry" method="post" class="formulaire_don">
+        <form action="https://api-testbed.maxicashapp.com/donationentry" method="post" class="formulaire_don" id="formulaire_don">
             <fieldset class="payer_info">
                 <section>
                     <h3>Vos informations</h3>
@@ -56,13 +56,36 @@ if (isset($_POST["don_submit"])) {
             </fieldset>
             <fieldset class="payement_info">
                 
-                <input type="submit" value="Donner" class="submit_button2" name="don_submit" ><br>
+                <input type="submit" value="Donner" class="submit_button2" name="don_submit" id="don_submit" ><br>
 
-                <a  href='https://api-testbed.maxicashapp.com/donationentry?data={MerchantID:"5cbebc271f2543be8181d7d28a0b30c5",Language:"fr"}' target="_blank">
+                <!-- <a  href='https://api-testbed.maxicashapp.com/donationentry?data={MerchantID:"5cbebc271f2543be8181d7d28a0b30c5",Language:"fr"}' target="_blank">
 
                     <img src="https://api-testbed.maxicashapp.com/images/donatewith_maxicash.png" style="width: 200px;">
-                </a>
+                </a> -->
+                <script>
+                    let form = document.querySelector("#formulaire_don");
+                    form.addEventListener("submit", function (e) {
+                        e.preventDefault(); 
+                        let req = new XMLHttpRequest(); 
+                        let data = new FormData(); 
+                        data.append("MerchantID", "5cbebc271f2543be8181d7d28a0b30c5");
+                        data.append("Language", "fr");
+                        req.open("POST", "https://api-testbed.maxicashapp.com/donationentry");
+                        req.addEventListener("load", function () {
+                            if (req.status >= 200 && req.status < 400) {
+                                // Appelle la fonction callback en lui passant la réponse de la requête
+                                callback(req.responseText);
+                            } else {
+                                console.error(req.status + " " + req.statusText + " " + url);
+                            }
+                        });
+                        req.addEventListener("error", function () {
+                            console.error("Erreur réseau avec l'URL " + url);
+                        });
+                        req.send(data);
 
+                    });
+                </script>
 
                 <span class="form_msg"><?php if(isset($msg)) { echo $msg; } ?></span>
 
