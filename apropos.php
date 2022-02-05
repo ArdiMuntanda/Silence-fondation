@@ -55,8 +55,8 @@ $text = $req-> fetch();
                     <h2>Mot du président</h2>
                     <div>
                         <h2>La prise en charge des enfants des rues une priorité pour tous, serait-elle un moyen évident de diminuer le taux des meurtres ?</h2>
-                        
-                        <p><h3>Enfant de la rue</h3>
+                        <h3>Enfant de la rue</h3>
+                        <p>
                             Cette appellation peut être exprimée par des mots ou termes différents, on peut comprendre l’expression enfant de la rue par ‘’ enfants sans abris ‘’ou ‘’ jeune sans abri ’’ ou encore ‘’ Enfant en rupture familiale’’. Ces différentes expressions sont aussi utilisées pour désigner ou représenter les enfants qui dépendent de la rue pour subvenir à leurs besoins primaires que ça soit pour vivre seul ou avec d’autres jeunes sans abri (sans domicile fixe) et qui ont un lien robuste avec les lieux publics (à titre illustratif les rues, les marches, les grandes artères ou encore la voie ferrée). Cette qualification plus large comprend les enfants qui travaillent dans la rue pour leur survie, et cela se ramène au concept anglais qu’on nomme le ‘’Streetisme’’ ...</p>
                     </div><br >
                     <a href="mot_du_president.php" class="form_link red">Lire la suite</a>
