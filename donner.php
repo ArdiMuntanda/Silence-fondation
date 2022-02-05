@@ -58,7 +58,7 @@ if (isset($_POST["don_submit"])) {
                 
                 <input type="submit" value="Donner" class="submit_button2" name="don_submit" ><br>
 
-                <a  href="https://api.maxicashapp.com/donationentry?data={MerchantID:'5cbebc271f2543be8181d7d28a0b30c5',Language:'fr'}" target="_blank">
+                <a  href='https://api-testbed.maxicashapp.com/donationentry?data={MerchantID:"5cbebc271f2543be8181d7d28a0b30c5",Language:"fr"}' target="_blank">
 
                     <img src="https://api-testbed.maxicashapp.com/images/donatewith_maxicash.png" style="width: 200px;">
                 </a>
