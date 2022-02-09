@@ -345,8 +345,8 @@ if (isset($_SESSION["silence_fondation"])) {
                                         <?php 
                                             $solde_usd = 0; 
                                             $solde_cdf = 0;
-                                            $bill_req = $bdd-> prepare("SELECT * FROM factures WHERE id_membre= ? ORDER BY moment DESC");
-                                            $bill_req-> execute([$id]);
+                                            $bill_req = $bdd-> prepare("SELECT * FROM factures WHERE email= ? ORDER BY moment DESC");
+                                            $bill_req-> execute([$user['email']]);
                                             while ($bill = $bill_req-> fetch()) { 
                                                 if ($bill["monnaie"] == "USD") {
                                                     $solde_usd += $bill["montant"];

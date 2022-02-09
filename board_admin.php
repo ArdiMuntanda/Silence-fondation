@@ -514,7 +514,7 @@ if (isset($_POST["event_submit"])) {
                                         </div>
                                         <form action="" method="post" style="display: none; " class="new_recit_form">
                                             <h4>Nouveau reçu</h4>
-                                            <input type="text" name="id_membre" class="text_input" placeholder="id du contributeur"><br><br>
+                                            <input type="email" name="email" class="text_input" placeholder="email du contributeur"><br><br>
                                             <input type="text" name="montant" class="text_input" placeholder="montant"><br><br>
                                             <select name="monnaie"  id="" class="text_input">
                                                 <option value="USD">Dollar</option>
@@ -528,14 +528,19 @@ if (isset($_POST["event_submit"])) {
                                         <span>
                                                 <?php 
                                                     if (isset($_POST["recit_submit"])) {
-                                                        $id_membre = htmlspecialchars($_POST["id_membre"]);
+                                                        $email = htmlspecialchars($_POST["email"]);
                                                         $montant = intval($_POST["montant"]);
                                                         $monnaie = htmlspecialchars($_POST["monnaie"]);
                                                         $date = htmlspecialchars($_POST["moment"]);
                                                         $motif = htmlspecialchars($_POST['motif']);
 
-                                                        $write = $bdd-> prepare("INSERT INTO factures (id_membre, montant, monnaie, motif, moment) VALUES (?, ?, ?, ?, ?)");
-                                                        $write-> execute([$id_membre, $montant, $monnaie, $date]);
+                                                        $reference = "";
+                                                        for ($i=0; $i < 5; $i++) { 
+                                                            $reference .= rand(0, 9);
+                                                        } 
+
+                                                        $write = $bdd-> prepare("INSERT INTO factures (email, montant, monnaie, motif, moment, reference) VALUES (?, ?, ?, ?, ?, ?)");
+                                                        $write-> execute([$email, $montant, $monnaie, $date, $reference]);
 
                                                         echo "La facture a été enregistrée !";
                                                     }
@@ -543,11 +548,11 @@ if (isset($_POST["event_submit"])) {
                                             </span>
                                         <div>
                                             <article class="all_recit">
-                                                <?php $req_recit = $bdd-> query("SELECT factures.*, membres.noms, membres.id_membre FROM factures INNER JOIN membres ON factures.id_membre = membres.id_membre ORDER BY factures.moment DESC");
+                                                <?php $req_recit = $bdd-> query("SELECT * FROM factures  ORDER BY moment DESC");
                                                 while ($recit= $req_recit-> fetch()) {?>
                                                     <div style="" class="one_recit">
                                                         <div>
-                                                            <h4><?=$recit["noms"]?></h4>
+                                                            <h4><?=$recit["email"]?></h4>
                                                             <span><?=$recit["moment"]?></span>
                                                         </div>
                                                         <p>

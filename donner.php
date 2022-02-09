@@ -1,10 +1,5 @@
 <?php  session_start(); 
-# include ("lien_db.php); 
-if (isset($_POST["don_submit"])) {
-    # code...
-}
-
-
+// include ("lien_db.php"); 
 ?>
 <!DOCTYPE html>
 <html lang="fr">
@@ -24,51 +19,83 @@ if (isset($_POST["don_submit"])) {
 <body>
     <?php include("entete.php"); ?>
     <div class="contenu" align="center">
-        <h2>Faire une don</h2>
-        <form action="https://api-testbed.maxicashapp.com/donationentry" method="post" class="formulaire_don">
-            <fieldset class="payer_info">
-                <section>
-                    <h3>Vos informations</h3>
-                    
-                        <input type="text" class="text_input" name="noms" placeholder="Votre nom complet" required><br><br>
-                        <input type="tel" class="text_input" name="tel" placeholder="Votre numéro de téléphone" required><br><br>
-                        <input type="email" class="text_input" placeholder="Votre adresse mail" name="email" ><br><br><br>
-                        <input type="text" class="text_input" name="montant" placeholder="Combien donnez-vous ?" required><br><br>
-                        <textarea name="motif"  cols="30" rows="10">Quel est le motif de votre contribution ?</textarea><br><br>                   
-                </section>
-                <section class="payement_method">
-                    <h3>Methode de payement</h3>
-                    <article>
-                        <label  for="airtel">Airtel Money</label>
-                        <label  for="mpesa">Mpesa</label>
-                        <label  for="orange">Orange Money</label>
-                        <label  for="paypal">Paypal</label>
-                        <label for="banc">Transaction bancaire</label>
-                    </article>
-                    <div class="pay_method_radio" style="visibility: hidden;">
-                        <input type="radio" name="payement_method" id="airtel" Value="Airtel">
-                        <input type="radio" name="payement_method" id="mpesa" Value="Mpesa">
-                        <input type="radio" name="payement_method" id="orange" value="Orange">
-                        <input type="radio" name="payement_method" id="paypal" value="paypal">
-                        <input type="radio" name="payement_method" id="banc" value="banc">
-                    </div>
-                </section>
-            </fieldset>
-            <fieldset class="payement_info">
-                
-                <input type="submit" value="Donner" class="submit_button2" name="don_submit" ><br>
+        <?php
+            if (isset($_GET["succes"])) {
+                $reference = htmlspecialchars($_GET["succes"]);
+                $update = $bdd-> prepare("UPDATE factures SET etat = 1 WHERE reference = '$reference' "); 
+                $update -> execute(); ?>
 
-                <a  href="https://api.maxicashapp.com/donationentry?data={MerchantID:'5cbebc271f2543be8181d7d28a0b30c5',Language:'fr'}" target="_blank">
+                <!-- afficher le message de succes de la transaction -->
 
-                    <img src="https://api-testbed.maxicashapp.com/images/donatewith_maxicash.png" style="width: 200px;">
-                </a>
+            <?php } else {
+        ?>
+            <h2>Faire une don</h2>
+            <form  method="post" class="formulaire_don" id="formulaire_don">
+                <fieldset class="payer_info">
+                    <section class="donation_info" >
+                        <h3>Vos informations</h3>
+                        
+                            <input type="text" class="text_input" name="noms" placeholder="Votre nom complet" ><br><br>
+                            <input type="tel" class="text_input" name="tel" placeholder="Votre numéro de téléphone" ><br><br>
+                            <input type="email" class="text_input" placeholder="Votre adresse mail" name="email" ><br><br><br>
+                            <input type="text" class="text_input" name="montant" placeholder="Combien en dollar US donnez-vous ?" ><br><br>
+                            <textarea name="motif" class="textarea"  cols="30" rows="10">Quel est le motif de votre contribution ?</textarea><br><br>                   
+                    </section>
+                    <section>
 
+                        <div class="payement_method">
+                            <h3>Methode de payement</h3>
+                            <article>
+                                <label  for="mobile" class="mobile" >Mobile Money</label>
+                                <label for="banc" class="banc">Carte bancaire</label>
+                                <label  for="paypal" class="paypal">Paypal</label>
+                            </article>
+                            <div class="pay_method_radio" style="visibility: hidden;">
+                                <input type="radio" name="payement_method" id="mobile" Value="mobile" onchange="
+                                document.querySelector('.mobile').style.border = '2px solid #679ACB';
+                                document.querySelector('.paypal').style.border = '1px solid black';
+                                document.querySelector('.banc').style.border = '1px solid black';
+                                " >
+                                <input type="radio" name="payement_method" id="paypal" value="paypal" onchange="
+                                document.querySelector('.paypal').style.border = '2px solid #679ACB';
+                                document.querySelector('.mobile').style.border = '1px solid black';
+                                document.querySelector('.banc').style.border = '1px solid black';
+                                ">
+                                <input type="radio" name="payement_method" id="banc" value="banc" onchange="
+                                document.querySelector('.banc').style.border = '2px solid #679ACB';
+                                document.querySelector('.mobile').style.border = '1px solid black';
+                                document.querySelector('.paypal').style.border = '1px solid black';
+                                ">
+                            </div>
+                        </div>
+                        <div class="payement_info">
+                        
+                            <input type="submit" value="Donner" class="submit_button2" name="don_submit" id="don_submit" ><br>
+                            <span class="form_msg"><?php if(isset($msg)) { echo $msg; } ?></span>
 
-                <span class="form_msg"><?php if(isset($msg)) { echo $msg; } ?></span>
-
-            </fieldset>
-        </form>
+                        </div>    
+                    </section>
+                </fieldset>
+            </form>
+            <form action="https://api-testbed.maxicashapp.com/PayEntryPost" method="POST" id="maxicash_form" >
+                <input type="hidden" name="PayType" value="MaxiCash">
+                <input type="hidden" name="Amount" id="amount" >
+                <input type="hidden" name="Currency" value="MaxiDollar">
+                <input type="hidden" name="Telephone" id="phone" >
+                <input type="hidden" name="Email" id="mail">
+            
+                <input type="hidden" name="MerchantID" value="5cbebc271f2543be8181d7d28a0b30c5">
+                <input type="hidden" name="MerchantPassword" value="c48eaa57e3694dfe8c0074587d4299ee">
+                <input type="hidden" name="Language" value="Fr">
+                <input type="hidden" name="Reference" id="reference">
+                <input type="hidden" name="accepturl" value="" id="accepturl" >
+                <input type="hidden" name="cancelurl" value="https://www.silencefondation.org/donner.php?fail">
+                <input type="hidden" name="declineurl" value="https://www.silencefondation.org/donner.php?declined">
+                <input type="hidden" name="notifyurl" value="https://www.silencefondation.org/donner.php?notify">
+            </form>
+        <?php } ?>
     </div>
     <?php include('pied.php'); ?>
+    <script src="js/pay.js"></script>
 </body>
 </html>
