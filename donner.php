@@ -96,7 +96,7 @@ if (isset($_POST["don_submit"])) {
             <input type="hidden" name="Amount" value="50">
             <input type="hidden" name="Currency" value="MaxiDollar">
             <input type="hidden" name="Telephone" value="+905391099210">
-            <input type="hidden" name="Email" value="ardimuntanda1@gmail.com">
+            <input type="hidden" name="Email" value="silencefondation@gmail.com">
         
             <input type="hidden" name="MerchantID" value="5cbebc271f2543be8181d7d28a0b30c5">
             <input type="hidden" name="MerchantPassword" value="[}$M}OMk">
