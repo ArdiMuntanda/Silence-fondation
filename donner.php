@@ -93,7 +93,7 @@ if (isset($_POST["don_submit"])) {
         </form>
         <form action="https://api-testbed.maxicashapp.com/PayEntryPost" method="POST">
             <input type="hidden" name="PayType" value="MaxiCash">
-            <input type="hidden" name="Amount" value="50">
+            <input type="hidden" name="Amount" value="500">
             <input type="hidden" name="Currency" value="MaxiDollar">
             <input type="hidden" name="Telephone" value="+905391099210">
             <input type="hidden" name="Email" value="silencefondation@gmail.com">
