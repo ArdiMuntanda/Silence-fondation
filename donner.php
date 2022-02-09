@@ -33,7 +33,7 @@ if (isset($_POST["don_submit"])) {
                         <input type="text" class="text_input" name="noms" placeholder="Votre nom complet" ><br><br>
                         <input type="tel" class="text_input" name="tel" placeholder="Votre numéro de téléphone" ><br><br>
                         <input type="email" class="text_input" placeholder="Votre adresse mail" name="email" ><br><br><br>
-                        <input type="text" class="text_input" name="montant" placeholder="Combien donnez-vous ?" ><br><br>
+                        <input type="text" class="text_input" name="montant" placeholder="Combien en dollar US donnez-vous ?" ><br><br>
                         <textarea name="motif" class="textarea"  cols="30" rows="10">Quel est le motif de votre contribution ?</textarea><br><br>                   
                 </section>
                 <section>
@@ -83,7 +83,7 @@ if (isset($_POST["don_submit"])) {
             <input type="hidden" name="MerchantPassword" value="c48eaa57e3694dfe8c0074587d4299ee">
             <input type="hidden" name="Language" value="Fr">
             <input type="hidden" name="Reference" id="reference">
-            <input type="hidden" name="accepturl" value="https://www.silencefondation.org/donner.php?success">
+            <input type="hidden" name="accepturl" value="" id="accepturl" >
             <input type="hidden" name="cancelurl" value="https://www.silencefondation.org/donner.php?fail">
             <input type="hidden" name="declineurl" value="https://www.silencefondation.org/donner.php?declined">
             <input type="hidden" name="notifyurl" value="https://www.silencefondation.org/donner.php?notify">
