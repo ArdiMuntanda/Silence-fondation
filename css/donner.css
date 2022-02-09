@@ -11,10 +11,13 @@ blue: #679ACB;
     border: none; 
 }
 .payer_info section {
-    border: 2px solid #947695;
-    border-radius: 5px;
     width: 45%;
     margin: 25px;
+}
+.payement_method , .donation_info, .payement_info {
+    border: 2px solid #947695;
+    border-radius: 5px;
+    margin: 10px;
 }
 .payement_method article label {
     display: block; 
@@ -28,11 +31,6 @@ blue: #679ACB;
 .payement_method article label:hover {
     border: 2px solid #679ACB;
 }
-.payement_info {
-    width: 50%;
-    border: 2px solid #947695;
-    border-radius: 5px;
-}
 @media screen and (max-device-width: 925px){
     .payer_info {
         flex-direction: column; 
@@ -41,10 +39,6 @@ blue: #679ACB;
         width:85%;
         margin: auto; 
         margin-bottom: 20px;
-    }
-    .payement_info {
-        width: 79%;
-        margin-bottom: 30px;
     }
 }
 @media screen and (max-device-width: 435px){
