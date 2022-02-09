@@ -1,4 +1,5 @@
 <?php 
+include_once("lien_db.php");
 if (isset($_POST)) {
     $noms = htmlspecialchars($_POST['noms']);
     $email = htmlspecialchars(strtolower($_POST['email']));
