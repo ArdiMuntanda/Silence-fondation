@@ -14,7 +14,7 @@ document.getElementById("formulaire_don").addEventListener("submit" , function (
                 document.getElementById("maxicash_form").submit(); 
             } 
         } else {
-            console.error(req.status + " " + req.statusText);
+            console.log(req.status + " " + req.statusText);
         }
     }
     req.open("POST", "https://silencefondation.org/pay_treatement.php");
