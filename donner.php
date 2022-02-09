@@ -25,7 +25,10 @@
                 $update = $bdd-> prepare("UPDATE factures SET etat = 1 WHERE reference = '$reference' "); 
                 $update -> execute(); ?>
 
-                <!-- afficher le message de succes de la transaction -->
+                <section class="donation_success_msg">
+                    <h2 >Votre contribution a bien été reçu !</h2>
+                    <p>Silence Fondation vous dit un grand merci de la part de tous ceux que cet argent aidera.  <strong>Que Dieu vous bénisse. </strong ></p>
+                </section>
 
             <?php } else {
         ?>
