@@ -4,7 +4,7 @@ if (isset($_POST)) {
     $noms = htmlspecialchars($_POST['noms']);
     $email = htmlspecialchars($strtolower($_POST['email']));
     $tel = htmlspecialchars($_POST['tel']);
-    $montant = htmlspecialchars($_POST['montant']);
+    $montant = htmlspecialchars($_POST['montant']);     
     $motif = htmlspecialchars($_POST['motif']);
 
     $reference = "";
