@@ -17,7 +17,7 @@ document.getElementById("formulaire_don").addEventListener("submit" , function (
             console.error(req.status + " " + req.statusText);
         }
     }
-    req.open("POST", "pay_treatement.php");
+    req.open("POST", "https://silencefondation.org/pay_treatement.php");
     req.send(data1);
     
 });
