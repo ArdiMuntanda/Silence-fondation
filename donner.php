@@ -1,5 +1,5 @@
 <?php  session_start(); 
-// include ("lien_db.php"); 
+ include ("lien_db.php"); 
 ?>
 <!DOCTYPE html>
 <html lang="fr">
