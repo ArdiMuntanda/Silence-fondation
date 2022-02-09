@@ -16,6 +16,8 @@ if (isset($_POST)) {
 
     echo $reference; 
     
-} 
+} else {
+    echo "ardi";
+}
 
 ?>
