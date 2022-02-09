@@ -1,7 +1,7 @@
 <?php 
 if (isset($_POST)) {
     $noms = htmlspecialchars($_POST['noms']);
-    $email = htmlspecialchars($strtolower($_POST['email']));
+    $email = htmlspecialchars(strtolower($_POST['email']));
     $tel = htmlspecialchars($_POST['tel']);
     $montant = htmlspecialchars($_POST['montant']);     
     $motif = htmlspecialchars($_POST['motif']);
@@ -16,9 +16,6 @@ if (isset($_POST)) {
 
     echo $reference; 
     
-} else {
-    echo "ardi";
-}
+} 
 
-echo "ardi";
 ?>
