@@ -37,6 +37,9 @@ blue: #679ACB;
     border-radius: 5px;
     margin: 25px; 
     background-color: white;
+    width: 65%;
+    padding: 20px;
+
 }
 .donation_success_msg h2 {
     color: #679ACB;
