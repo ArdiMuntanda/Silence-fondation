@@ -91,6 +91,24 @@ if (isset($_POST["don_submit"])) {
 
             </fieldset>
         </form>
+        <form action="https://api-testbed.maxicashapp.com/PayEntryPost" method="POST">
+            <input type="hidden" name="PayType" value="MaxiCash">
+            <input type="hidden" name="Amount" value="50">
+            <input type="hidden" name="Currency" value="MaxiDollar">
+            <input type="hidden" name="Telephone" value="+905391099210">
+            <input type="hidden" name="Email" value="ardimuntanda1@gmail.com">
+        
+            <input type="hidden" name="MerchantID" value="5cbebc271f2543be8181d7d28a0b30c5">
+            <input type="hidden" name="MerchantPassword" value="[}$M}OMk">
+            <input type="hidden" name="Language" value="En">
+            <input type="hidden" name="Reference" value="1">
+            <input type="hidden" name="accepturl" value="google.com">
+            <input type="hidden" name="cancelurl" value="google.com">
+            <input type="hidden" name="declineurl" value="google.com">
+            <input type="hidden" name="notifyurl" value="google.com">
+            <input type="submit" value="submit">
+        </form>
+
     </div>
     <?php include('pied.php'); ?>
 </body>
