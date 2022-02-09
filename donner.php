@@ -24,11 +24,13 @@
                 $reference = htmlspecialchars($_GET["success"]);
                 $update = $bdd-> prepare("UPDATE factures SET etat = 1 WHERE reference = '$reference' "); 
                 $update -> execute(); ?>
+            <div class="succes_msg_container" align="center">
 
                 <section class="donation_success_msg">
                     <h2 >Votre contribution a bien été reçu !</h2>
                     <p>Silence Fondation vous dit un grand merci de la part de tous ceux que cet argent aidera. <br> <h3>Que Dieu vous bénisse. </h3 ></p>
                 </section>
+            </div>
 
             <?php } else {
         ?>
