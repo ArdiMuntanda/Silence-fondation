@@ -20,8 +20,8 @@
     <?php include("entete.php"); ?>
     <div class="contenu" align="center">
         <?php
-            if (isset($_GET["succes"])) {
-                $reference = htmlspecialchars($_GET["succes"]);
+            if (isset($_GET["status"], $_GET["success"], $_GET["reference"]) && $_GET["status"] == "success" && $_GET["reference"] == $_GET["success"]) {
+                $reference = htmlspecialchars($_GET["success"]);
                 $update = $bdd-> prepare("UPDATE factures SET etat = 1 WHERE reference = '$reference' "); 
                 $update -> execute(); ?>
 
