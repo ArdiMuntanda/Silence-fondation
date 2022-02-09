@@ -99,7 +99,7 @@ if (isset($_POST["don_submit"])) {
             <input type="hidden" name="Email" value="silencefondation@gmail.com">
         
             <input type="hidden" name="MerchantID" value="5cbebc271f2543be8181d7d28a0b30c5">
-            <input type="hidden" name="MerchantPassword" value="[}$M}OMk">
+            <input type="hidden" name="MerchantPassword" value="c48eaa57e3694dfe8c0074587d4299ee">
             <input type="hidden" name="Language" value="En">
             <input type="hidden" name="Reference" value="1">
             <input type="hidden" name="accepturl" value="google.com">
