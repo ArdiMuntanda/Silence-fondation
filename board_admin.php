@@ -548,7 +548,7 @@ if (isset($_POST["event_submit"])) {
                                             </span>
                                         <div>
                                             <article class="all_recit">
-                                                <?php $req_recit = $bdd-> query("SELECT * FROM factures  ORDER BY moment DESC");
+                                                <?php $req_recit = $bdd-> query("SELECT * FROM factures WHERE etat = 1 ORDER BY moment DESC");
                                                 while ($recit= $req_recit-> fetch()) {?>
                                                     <div style="" class="one_recit">
                                                         <div>
