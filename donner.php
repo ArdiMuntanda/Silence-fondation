@@ -23,9 +23,15 @@
             if (isset($_GET["status"], $_GET["success"], $_GET["reference"]) && $_GET["status"] == "success" && $_GET["reference"] == $_GET["success"]) {
                 $reference = htmlspecialchars($_GET["success"]);
                 $update = $bdd-> prepare("UPDATE factures SET etat = 1 WHERE reference = '$reference' "); 
-                $update -> execute(); ?>
+                $update -> execute(); 
+                # notification to silence fondation 
+                include_once("fonctions.php");
+                $success_msg = "<p> veuillez consulter les factures en vous connectant sur silencefondation.org pour avoir plus d'information.Cliquez sur le lien suivant: </p><br>
+                <a href='https://silencefondation.org/connexion.php'>Https://silencefondation.org/connexion.php</a>
+                ";
+                oneMail("Vous venez de recevoir une donation", $success_msg, "ardimuntanda1@gmail.com");
+        ?>
             <div class="succes_msg_container" align="center">
-
                 <section class="donation_success_msg">
                     <h2 >Votre contribution a bien été reçu !</h2>
                     <p>Silence Fondation vous dit un grand merci de la part de tous ceux que cet argent aidera. <br> <h3>Que Dieu vous bénisse. </h3 ></p>
