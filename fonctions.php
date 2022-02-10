@@ -166,7 +166,7 @@ function oneMail($sujet, $message, $destination) {
 	<body style="background-color: white;padding: 0; margin: 0;">
         <header style="display: flex;align-items: center;justify-content: left;" >
             <a href="https://silencefondation.org/" style="display: block;"><img src="https://silencefondation.org/logos/silence%20logo.png" alt="" height="50px"></a>
-            <a href="https://silencefondation.org/" style="display: grid;place-items: center;margin-left: 15px"><img src="https://silencefondation.org/logos/silence%20word.png" alt="le logo de silence fondation" height="25px"></a>
+            <a href="https://silencefondation.org/" style="place-items: center;display:grid;margin-left: 15px"><img src="https://silencefondation.org/logos/silence%20word.png" alt="le logo de silence fondation" height="25px"></a>
         </header>
         <div style="min-height: 400px;width: 100%;" align="center" >
             
