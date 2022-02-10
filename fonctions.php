@@ -167,7 +167,7 @@ function oneMail($sujet, $message, $destination) {
         <header >
             <a href="https://silencefondation.org/" >
                 <img src="https://silencefondation.org/logos/silence%20logo.png" alt="" height="50px">
-                <img src="https://silencefondation.org/logos/silence%20word.png" alt="le logo de silence fondation" height="25px">
+                <img src="https://silencefondation.org/logos/silence%20word.png" alt="le logo de silence fondation" height="40px">
             </a>
         </header>
         <div style="min-height: 400px;width: 100%;" align="center" >
