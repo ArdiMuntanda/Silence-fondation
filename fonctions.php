@@ -154,7 +154,7 @@ function sendMessage($destinataire, $message) {
     
 }
 
-function oneMail($subject, $message, $destination) {
+function oneMail($sujet, $message, $destination) {
     $header="MIME-Version: 1.0\r\n";
     $header.='From:Silence Fondation<silencefondation@gmail.com>'."\n";
     $header.='Reply-to:Silence Fondation<silencefondation@gmail.com>'."\n";

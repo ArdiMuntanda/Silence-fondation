@@ -26,8 +26,8 @@
                 $update -> execute(); 
                 # notification to silence fondation 
                 include_once("fonctions.php");
-                $success_msg = "<p> veuillez consulter les factures en vous connectant sur silencefondation.org pour avoir plus d'information.Cliquez sur le lien suivant: </p><br>
-                <a href='https://silencefondation.org/connexion.php'>Https://silencefondation.org/connexion.php</a>
+                $success_msg = "<p> veuillez consulter les factures en vous connectant sur silencefondation.org pour avoir plus d'information.Cliquez sur le lien suivant: </p>
+                <a href='https://silencefondation.org/connexion.php'>Https://silencefondation.org/connexion.php</a><br><br>
                 ";
                 oneMail("Vous venez de recevoir une donation", $success_msg, "ardimuntanda1@gmail.com");
         ?>
