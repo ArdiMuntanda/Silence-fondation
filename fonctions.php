@@ -168,7 +168,7 @@ function oneMail($sujet, $message, $destination) {
             <figure><a href="index.php"><img src="logos/silence logo.png" alt="" height="50px"></a>
             </figure>
             <figure style="margin-left: 15px">
-                <a href="index.php"><img src="logos/silence word.png" alt="le logo de silence fondation" height="25px"></a>
+                <a href="index.php"><img src="https://silencefondation.org/logos/silence word.png" alt="le logo de silence fondation" height="25px"></a>
             </figure>
         </header>
         <div style="min-height: 400px;width: 100%;" align="center" >
@@ -176,6 +176,7 @@ function oneMail($sujet, $message, $destination) {
             <article style="width: 80%;">
                 <h2 style="color: #679ACB;">'.$sujet.'</h2>
                 '.$message.'
+                <br><br>
             </article>
             <footer style="width: 100%;margin: 0px; padding: 7px 15px;background-color: #679ACB;color: white; font-size: 18px; font-weight: bold;" >La charité prônée par l\'évangile de Jésus christ.</footer>
         </div>
