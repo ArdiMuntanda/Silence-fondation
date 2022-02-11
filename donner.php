@@ -80,7 +80,6 @@
                             </div>
                         </div>
                         <div class="payement_info">
-                        
                             <input type="submit" value="Donner" class="submit_button2" name="don_submit" id="don_submit" ><br>
                             <span class="form_msg"><?php if(isset($msg)) { echo $msg; } ?></span>
 
