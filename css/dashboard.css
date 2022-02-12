@@ -117,6 +117,7 @@ blue: #679ACB;
     border: 1px solid #679ACB;
     border-radius: 5px;
     margin: 20px;
+    padding: 8px;
 }
 .member_result_block div h3 span {
     font-weight: normal; 
