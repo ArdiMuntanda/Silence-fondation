@@ -128,6 +128,14 @@ blue: #679ACB;
     color: black; 
     word-wrap: break-word;
 }
+.new_member_mark {
+    background-color: red;
+    color: white;
+    padding: 5px 8px;
+    font-weight: bold;
+    border-radius: 5px;
+    margin: 10px 30px;
+}
 .board_profile_img {
     width: 100px; 
     height: 100px;
@@ -283,6 +291,12 @@ blue: #679ACB;
     }
     .member_result_block div {
         width: 95%;
+        position: relative;
+    }
+    .new_member_mark {
+        position: absolute;
+        right: 5px;
+        top: 50%;
     }
     /* responsive identité membre */ 
     #identite_membre {

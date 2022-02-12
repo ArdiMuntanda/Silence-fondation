@@ -165,7 +165,7 @@ if (isset($_POST["event_submit"])) {
                                                     </a>
                                                 </h3>
                                                 <?php if ($res["status"] == 0) { ?>
-                                                <section style="background-color: red; color: white; padding: 5px 8px;font-weight: bold;border-radius: 5px; margin: 10px 30px;">New</section>
+                                                <section class="new_member_mark" >New</section>
                                                 <?php } ?>
                                             </div>
                                     <?php  }
