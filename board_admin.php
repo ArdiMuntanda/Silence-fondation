@@ -154,7 +154,7 @@ if (isset($_POST["event_submit"])) {
                                     <section id="all_members">
                                         <?php $request = $bdd-> query("SELECT * FROM membres ORDER BY `status`");
                                         while ($res = $request -> fetch()) { ?>
-                                            <div>
+                                            <div class="single_member">
                                                 <figure>
                                                     <img src="<?php if ($res['profil'] != null) { echo $res['profil']; } else { echo "icônes/violet avatar.png"; } ?>" height="50px">
                                                 </figure>
