@@ -125,6 +125,7 @@ blue: #679ACB;
 .member_result_block div h3 a {
     text-decoration: none; 
     color: black; 
+    word-wrap: break-word;
 }
 .board_profile_img {
     width: 100px; 
