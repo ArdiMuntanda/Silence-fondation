@@ -284,19 +284,19 @@ blue: #679ACB;
     }
     /*result on member search */
     .member_result_block {
-        width: 95%;
+        width: 90%;
     }
     .member_result_block figure {
         display: none;
     }
     .member_result_block div {
-        width: 95%;
+        width: 85%;
         position: relative;
     }
     .new_member_mark {
         position: absolute;
-        right: 5px;
-        top: 50%;
+        right: 0px;
+        margin-right: 5px; 
     }
     /* responsive identité membre */ 
     #identite_membre {
