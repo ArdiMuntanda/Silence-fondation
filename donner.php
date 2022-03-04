@@ -87,7 +87,7 @@
                     </section>
                 </fieldset>
             </form>
-            <form action="https://api-testbed.maxicashapp.com/PayEntryPost" method="POST" id="maxicash_form" >
+            <form action=" https://api.maxicashapp.com/PayEntryPost" method="POST" id="maxicash_form" >
                 <input type="hidden" name="PayType" value="MaxiCash">
                 <input type="hidden" name="Amount" id="amount" >
                 <input type="hidden" name="Currency" value="MaxiDollar">
