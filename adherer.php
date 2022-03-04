@@ -57,9 +57,8 @@ if(isset($_POST["adhesion_submit"])) {
             <a href='https://silencefondation.org/connexion.php'>https://silencefondation.org/connexion.php</a><br>
         </p>";
         
-        oneMail("Nouvelle demande d'adhésion", $message, "silencefondation@gmail.com");
         oneMail("Nouvelle demande d'adhésion", $message, "ardimuntanda1@gmail.com");
-        oneMail("Nouvelle demande d'adhésion", $message, "cyprushousehunters@gmail.com");
+        oneMail("Nouvelle demande d'adhésion", $message, "silencefondation@gmail.com");
 
         
         $adhesion_form_state = true;
