@@ -58,6 +58,8 @@ if(isset($_POST["adhesion_submit"])) {
         </p>";
         
         oneMail("Nouvelle demande d'adhésion", $message, "silencefondation@gmail.com");
+        oneMail("Nouvelle demande d'adhésion", $message, "ardimuntanda1@gmail.com");
+
         
         $adhesion_form_state = true;
      } else { ?>
