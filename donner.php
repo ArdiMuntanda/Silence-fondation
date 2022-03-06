@@ -29,7 +29,7 @@
                 $success_msg = "<p> veuillez consulter les factures en vous connectant sur silencefondation.org pour avoir plus d'information.Cliquez sur le lien suivant: </p>
                 <a href='https://silencefondation.org/connexion.php'>Https://silencefondation.org/connexion.php</a>
                 ";
-                oneMail("Vous venez de recevoir une donation", $success_msg, "silencefondation@gmail.com");
+                oneMail("Vous venez de recevoir une donation", $success_msg, "Rdcongo@silencefondation.org");
         ?>
             <div class="succes_msg_container" align="center">
                 <section class="donation_success_msg">

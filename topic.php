@@ -17,6 +17,12 @@ if (isset($_POST['msg_submit'])) {
         $q= $bdd-> query("SELECT id FROM forum_message ORDER BY id DESC LIMIT 1");
         $id_msg = $q-> fetch(); 
 
+        include_once("fonctions.php");
+        $success_msg = "<p> Vous venez de recevoir un nouveau message dans le Forum de Silence Fondation, sous le sujet <strong>".$sujet."</strong>. Pour répondre, Cliquez sur le lien suivant: </p>
+        <a href='https://silencefondation.org/topic.php?q=".$topic."#".$id_msg['id']."'>Https://silencefondation.org/connexion.php</a>
+        ";
+        oneMail("Nouveau message dans le forum", $success_msg, "Rdcongo@silencefondation.org");
+
         header('location: topic.php?q='.$topic .'#'.$id_msg["id"]);
     } 
 }

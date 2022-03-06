@@ -207,7 +207,7 @@ if (isset($_POST["event_submit"])) {
                                             <p>Veuillez vous rendre sur le site de silence fondation pour plus d'information ou cliquez sur le sur le lien suivant:<br>
                                                 <a href='https://silencefondation.org/connexion.php'>https://silencefondation.org/</a>
                                             </p>";
-                                            oneMail("Demande d'adhésion acceptée", $message2, "silencefondation@gmail.com");
+                                            oneMail("Demande d'adhésion acceptée", $message2, "Rdcongo@silencefondation.org");
                                             ?>
                                             <script>window.location.replace("board_admin.php?id_membre=<?=$id; ?>&option=membres&membre=<?=$_GET['membre']; ?>");</script>
                                             <?php

@@ -56,8 +56,6 @@ if(isset($_POST["adhesion_submit"])) {
         <p>Pour répondre à sa demande veuillez vous connecter sur le site web silencefondation.org ou cliquez sur le lien suivant: <br > 
             <a href='https://silencefondation.org/connexion.php'>https://silencefondation.org/connexion.php</a><br>
         </p>";
-        
-        oneMail("Nouvelle demande d'adhésion", $message, "ardimuntanda1@gmail.com");
         oneMail("Nouvelle demande d'adhésion", $message, "Rdcongo@silencefondation.org");
 
         
